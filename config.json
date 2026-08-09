@@ -1,0 +1,8 @@
+{
+  "panel": {
+    "port": "54321",
+    "username": "admin",
+    "password": "",
+    "login_secret": ""
+  }
+}
